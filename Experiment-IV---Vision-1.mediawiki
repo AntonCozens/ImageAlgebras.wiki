@@ -43,11 +43,34 @@ Excite images become excited when they prefix a sequence:
 
  I1!I2.I3
 
-=== Query ===
+When the above image is excited the head splits from the tail:
+
+ I1!I2    I3
+
+The head is now free and I2 will be transmitted over I1.
+If there is a receptor listening on I1 it will pick up I2.
+Jumping ahead:
+
+ I1!I2.I3 + I1?I4.I5
+ Excite
+ I1!I2    I3 + I1?I4    I5
+ Relax
+ I3 + I5[I2/I4]
+
+=== Query / Receptors ===
 
 Query images become excited when they prefix a sequence:
 
  I1?I2.I3
+
+The image I2 is said to be a binding image.
+Instances of I2 in sequents are said to be bound.
+
+ (I?(I+I)).(I+I).(I+I)
+
+In the left part of the image, both instances of (I+I) are bound.
+
+'''Note''': some brackets have been left out here.
 
 === Reductions ===
 
@@ -55,11 +78,6 @@ The main reduction is following the excitement of an image the
 image quietens.
 
  I1!I2.I3 + I1?I4.I5  --->  I3 + I5[I2/I4]
-
-* &sum;
-
-- <img src="https://latex.codecogs.com/gif.latex?s=\text { \sum_{k=1}^N k^2 }  " /> 
-
 
 == Python - The Implementation Language ==
 
