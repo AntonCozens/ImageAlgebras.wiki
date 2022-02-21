@@ -3,10 +3,22 @@
 The purpose of this work was to find a deep connection
 between beta reduction and register machines.
 This has been investigated via a higher order
-type free process algebras similar to CHOOCS
+type free process algebras similar to CHOCS
 called the image algebras (IA).
 
 The full syntax for IAs is:
 
- i = I  i+i  i.i  i?i  i!i  i#i  i*i
+ i = I  i+i  i.i  i!i  i?i  i#i  i*i
 
+* + - Choice
+* . - Sequence
+* ! - Excite
+* ? - Query
+* # - Filter
+* * - Mutate
+
+Algebras based on the full syntax are called closed image algebras (CIAs).
+Simpler algebras are the Open image alegebras (OIAs).
+They are based on the simpler language:
+
+ i = I  i+i  i.i  i!i  i?i
