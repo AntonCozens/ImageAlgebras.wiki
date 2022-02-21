@@ -66,3 +66,11 @@ class Image:
             return "I"
         return "(" + str(self.L) + self.Op + str(self.R) + ")"
 </pre>
+
+==== Choice Example ====
+
+<pre>
+Imaage(S1, Op.C, Image(S2, Op.C, Image(S3, Op.C,   )))
+</pre>
+
+==== Sequence Example ====
