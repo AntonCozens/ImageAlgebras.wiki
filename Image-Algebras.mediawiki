@@ -2,6 +2,11 @@
 
 The purpose of this work was to find a deep connection
 between beta reduction and register machines.
+This has been investigated via a higher order
+type free process algebras similar to CHOOCS
+called the image algebras (IA).
+
+The full syntax for IAs is:
 
  i = I  i+i  i.i  i?i  i!i  i#i  i*i
 
