@@ -39,7 +39,17 @@ Sequences are built in a similar way.
 
 === Excite ===
 
+Excite images become excited when they prefix a sequence:
+
+ I1!I2.I3
+
 === Query ===
+
+Query images become excited when they prefix a sequence:
+
+ I1?I2.I3
+
+=== Reductions ===
 
 == Python - The Implementation Language ==
 
