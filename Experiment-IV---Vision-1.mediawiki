@@ -26,3 +26,15 @@ In this implementation these will be built as binary trees, e.g.
  (S1, +, (S2, +, (S3 + . . .)))
 
 === Sequence === 
+
+Sequences are built in a similar way.
+
+ (S1, ., (S2, ., (S3 . . . .)))
+
+=== Excite ===
+
+=== Query ===
+
+== Python - The Implementation Language ==
+
+=== Abstract Trees === 
