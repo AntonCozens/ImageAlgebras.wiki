@@ -1,8 +1,28 @@
 This page is a detailed explanation of a Reduction Machine for
 Experiment IV - Vision 1.
 
+= Experiment IV - Vision 1 =
+
+
+
 == The Language ==
 
+ i = I  i+i  i.i  i!i  i?i
+
+* + - Choice
+* . - Sequence
+* ! - Excite
+* ? - Query
+
 === Choice ===
+
+The main structure of expressions will be a sum of products
+or choices of sequences.
+
+ S1 + S2 + S3 + . . .
+
+In this implementation these will be built as binary trees, e.g.
+
+ (S1, +, (S2, +, (S3 + . . .)))
 
 === Sequence === 
