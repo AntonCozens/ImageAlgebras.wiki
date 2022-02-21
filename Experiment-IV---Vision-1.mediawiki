@@ -3,6 +3,15 @@ Experiment IV - Vision 1.
 
 = Experiment IV - Vision 1 =
 
+== Aims and Objectives ==
+
+Show that a reduction engine can be implemented for a simple algebra
+such that it is possible to create a clock.
+
+The purpose is to show that amongst randomly generated images
+emergent infinite behaviours both constant and expanding
+will emerge. 
+
 == The Language ==
 
  i = I  i+i  i.i  i!i  i?i
