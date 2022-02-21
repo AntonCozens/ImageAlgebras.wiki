@@ -3,16 +3,22 @@ Experiment IV - Vision 1.
 
 = Experiment IV - Vision 1 =
 
-
-
 == The Language ==
 
  i = I  i+i  i.i  i!i  i?i
 
+=== Operators ===
+
+* I - One - Unity - A concrete instance
 * + - Choice
 * . - Sequence
 * ! - Excite
 * ? - Query
+
+'''NOTE''': It is important to note that all operators are binary opertors.
+
+There are no named variables in an Image Algebra.
+Image are used for binding. 
 
 === Choice ===
 
