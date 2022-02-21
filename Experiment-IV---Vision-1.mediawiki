@@ -38,3 +38,31 @@ Sequences are built in a similar way.
 == Python - The Implementation Language ==
 
 === Abstract Trees === 
+
+‎<pre>
+class Op:
+    I = "I"
+    C = "+"
+    S = "."
+    E = "!"
+    Q = "?"
+
+class Image:
+    def __init__(self, L, Op, R):
+        self._Op = Op
+        self._L = L
+        self._R = R
+    @property
+    def Op(self):
+        return self._Op
+    @property
+    def L(self):
+        return self._L
+    @property
+    def R(self):
+        return self._R
+    def __str__(self):
+        if self._Op == Op.I:
+            return "I"
+        return "(" + str(self.L) + self.Op + str(self.R) + ")"
+</pre>
