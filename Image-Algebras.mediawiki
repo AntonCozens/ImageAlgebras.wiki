@@ -22,3 +22,8 @@ Simpler algebras are the Open image alegebras (OIAs).
 They are based on the simpler language:
 
  i = I  i+i  i.i  i!i  i?i
+
+The problem with OIAs is crossed wires.
+
+We want to construct an Image similar to CHOCS for a clock
+and then see how this relates to (beta). 
