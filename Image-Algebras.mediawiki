@@ -1,0 +1,7 @@
+== Intoduction ==
+
+The purpose of this work was to find a deep connection
+between beta reduction and register machines.
+
+"    " i = I i+i i.i i?i i!i
+
