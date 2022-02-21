@@ -51,6 +51,11 @@ Query images become excited when they prefix a sequence:
 
 === Reductions ===
 
+The main reduction is following the excitement of an image the
+image quietens.
+
+ I1!I2.I3 + I1?I4.I5  --->  I3 + I5[I2/I4]
+
 == Python - The Implementation Language ==
 
 === Abstract Trees === 
