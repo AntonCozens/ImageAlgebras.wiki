@@ -123,7 +123,7 @@ class Image:
 ==== Choice Example ====
 
 <pre>
-Imaage(S1, Op.C, Image(S2, Op.C, Image(S3, Op.C, IX)))
+Image(S1, Op.C, Image(S2, Op.C, Image(S3, Op.C, IX)))
 </pre>
 
 ==== Sequence Example ====
