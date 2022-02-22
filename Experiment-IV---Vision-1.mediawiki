@@ -92,6 +92,20 @@ image quietens.
 
  I1!I2.I3 + I1?I4.I5  --->  I3 + I5[I2/I4]
 
+=== The Reduction Engine ===
+
+The reduction engine takes images and
+applies reductions non deterministically until they become static.
+
+ ReductionEngine(image: Image) -> Image:
+     newImage = image
+     while True: 
+         oldImage = newImage
+         newImage = Relax(React(Excite(image)))
+         print (str(newImage ))
+         if newImage == oldImage:
+             return newImage
+
 == Python - The Implementation Language ==
 
 === Abstract Trees === 
