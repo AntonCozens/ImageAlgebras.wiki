@@ -106,6 +106,8 @@ applies reductions non deterministically until they become static.
          if newImage == oldImage:
              return newImage
 
+The reduction engine will keep going until no reductions are possible.
+
 == Python - The Implementation Language ==
 
 === Abstract Trees === 
