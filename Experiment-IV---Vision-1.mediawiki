@@ -10,7 +10,7 @@ such that it is possible to create a clock.
 
 The purpose is to show that amongst randomly generated images
 emergent infinite behaviours both constant and expanding
-will emerge. 
+will emerge without the need for explicit recursion. 
 
 == The Language ==
 
