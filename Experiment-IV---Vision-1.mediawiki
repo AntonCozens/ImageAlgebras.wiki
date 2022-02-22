@@ -46,7 +46,7 @@ Sequences are built in a similar way.
 
  (I1, ., (I2, ., (I3 . . . .)))
 
-=== Excite ===
+=== Excite / Transmit ===
 
 Excite images become excited when they prefix a choice sequence:
 
@@ -66,7 +66,7 @@ Jumping ahead:
  Relax
  I3 + I5[I2/I4]
 
-=== Query / Receptors ===
+=== Query / Receptor ===
 
 Query images become excited when they prefix a choice sequence:
 
